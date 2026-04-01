@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container mt-5 p-5 text-center border border-2 border-light w-75">
+<h1>School List</h1>
+    <ol>
+    {% for i in schools %}
+    <li><a href="{% url 'app1:detail' i.id %}">{{i.name}}</a> </li>
+
+     {% endfor %}
+    </ol>
+</div>
+{% endblock %}
